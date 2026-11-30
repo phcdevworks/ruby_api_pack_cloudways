@@ -11,7 +11,7 @@ group :development, :test do
   gem 'rubocop', '~> 1.92', require: false
   gem 'rubocop-performance', '~> 1.27', require: false
   gem 'rubocop-rake', '~> 0.7.1', require: false
-  gem 'rubocop-rspec', '~> 3.10', require: false
+  gem 'rubocop-rspec', '~> 3.11', require: false
   gem 'simplecov', '~> 1.3', require: false
   gem 'vcr', '~> 6.4'
   gem 'webmock', '~> 3.38'
